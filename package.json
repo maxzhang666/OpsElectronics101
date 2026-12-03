@@ -1,0 +1,16 @@
+{
+  "name": "ops-electronics101",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained local mirror of the Electronics 101 public web application.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check server.mjs",
+    "build": "node --input-type=module -e \"import { cp } from 'node:fs/promises'; await cp('public', 'dist', { recursive: true });\""
+  }
+}
