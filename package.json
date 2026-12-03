@@ -8,9 +8,17 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "node server.mjs",
-    "start": "node server.mjs",
-    "check": "node --check server.mjs",
-    "build": "node --input-type=module -e \"import { cp } from 'node:fs/promises'; await cp('public', 'dist', { recursive: true });\""
+    "dev": "vite --host 127.0.0.1",
+    "start": "vite --host 127.0.0.1",
+    "check": "node --check src/main.js && node --check src/electronics.js && node --check src/i18n.js",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "three": "0.186.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "vite": "^8.4.1"
   }
 }
