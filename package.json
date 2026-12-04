@@ -10,11 +10,14 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "start": "vite --host 127.0.0.1",
-    "check": "node --check src/main.js && node --check src/electronics.js && node --check src/i18n.js",
+    "check": "node scripts/check.mjs",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
+    "@fontsource/barlow": "5.3.0",
+    "@fontsource/barlow-semi-condensed": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
     "three": "0.186.0"
   },
   "devDependencies": {

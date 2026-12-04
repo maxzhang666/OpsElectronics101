@@ -145,7 +145,7 @@ export function initialLanguage() {
   if (languages.some((t) => t.code === e)) {
     return e;
   } else {
-    return `en`;
+    return `zh`;
   }
 }
 export async function setLanguage(e, { save: t = true, fonts: n } = {}) {
